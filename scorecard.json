@@ -1,27 +1,27 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "version": "ff-1",
- "days_chained": 44,
- "head": "716e554e87a15f992fbbc4f47971cc8af8f0d53e75b0dfd4b33cd08a8a4e5add",
- "released_through": "2026-11-03",
+ "days_chained": 45,
+ "head": "4a44e3b9593931297056ca9e043741c84ba10e4e3580dccd56980154573b2242",
+ "released_through": "2026-11-04",
  "live": {
-  "labels": 3188,
+  "labels": 3239,
   "method": "v2: clustered t (week \u22645d, month >5d), reversals winsorised 1%/99%",
   "horizons": {
    "5": {
     "by_label": {
      "flow": {
-      "n": 2200,
+      "n": 2204,
       "revert_rate": 0.52,
-      "mean_reversal": 0.0035,
-      "median_reversal": 0.0024,
+      "mean_reversal": 0.0034,
+      "median_reversal": 0.0023,
       "sd": 0.0726
      },
      "fact": {
-      "n": 758,
-      "revert_rate": 0.471,
-      "mean_reversal": -0.0005,
-      "median_reversal": -0.0032,
+      "n": 759,
+      "revert_rate": 0.472,
+      "mean_reversal": -0.0004,
+      "median_reversal": -0.0031,
       "sd": 0.0731
      },
      "mixed": {
@@ -37,10 +37,10 @@
       "mean_reversal": null
      }
     },
-    "spread": 0.0039,
-    "spread_w": 0.0039,
-    "t": 0.77,
-    "t_naive": 1.28,
+    "spread": 0.0038,
+    "spread_w": 0.0038,
+    "t": 0.74,
+    "t_naive": 1.22,
     "clusters": 9,
     "cluster_by": "week",
     "verdict": "NOT PROVEN \u2014 the gap is not significant once same-day moves are grouped",
@@ -52,25 +52,25 @@
    "21": {
     "by_label": {
      "flow": {
-      "n": 1211,
-      "revert_rate": 0.442,
-      "mean_reversal": -0.0134,
-      "median_reversal": -0.0197,
-      "sd": 0.1442
+      "n": 1352,
+      "revert_rate": 0.478,
+      "mean_reversal": -0.0037,
+      "median_reversal": -0.0075,
+      "sd": 0.1446
      },
      "fact": {
-      "n": 450,
-      "revert_rate": 0.422,
-      "mean_reversal": -0.0163,
-      "median_reversal": -0.015,
-      "sd": 0.1147
+      "n": 507,
+      "revert_rate": 0.438,
+      "mean_reversal": -0.0105,
+      "median_reversal": -0.0123,
+      "sd": 0.1206
      },
      "mixed": {
-      "n": 6,
-      "revert_rate": 0.667,
-      "mean_reversal": 0.0772,
-      "median_reversal": 0.0287,
-      "sd": 0.1411
+      "n": 8,
+      "revert_rate": 0.75,
+      "mean_reversal": 0.0822,
+      "median_reversal": 0.0542,
+      "sd": 0.123
      },
      "unknown": {
       "n": 0,
@@ -78,13 +78,13 @@
       "mean_reversal": null
      }
     },
-    "spread": 0.0029,
-    "spread_w": 0.003,
-    "t": 13.84,
-    "t_naive": 0.42,
+    "spread": 0.0068,
+    "spread_w": 0.0074,
+    "t": 1.11,
+    "t_naive": 1.03,
     "clusters": 2,
     "cluster_by": "month",
-    "verdict": "WORKING \u2014 fact-labelled moves kept going more than flow-labelled ones",
+    "verdict": "NOT PROVEN \u2014 the gap is not significant once same-day moves are grouped",
     "need": {
      "per_label": 300,
      "t": 2.0
@@ -102,38 +102,38 @@
     "test": "gap_gt_0",
     "horizons": {
      "5": {
-      "n_flow": 2200,
-      "n_fact": 758,
-      "flow_mean": 0.0035,
-      "fact_mean": -0.0005,
-      "flow_mean_w": 0.0032,
-      "fact_mean_w": -0.0008,
-      "flow_median": 0.0024,
-      "fact_median": -0.0032,
-      "spread": 0.0039,
-      "spread_w": 0.0039,
-      "t_naive": 1.28,
-      "t_clustered": 0.77,
+      "n_flow": 2204,
+      "n_fact": 759,
+      "flow_mean": 0.0034,
+      "fact_mean": -0.0004,
+      "flow_mean_w": 0.0031,
+      "fact_mean_w": -0.0007,
+      "flow_median": 0.0023,
+      "fact_median": -0.0031,
+      "spread": 0.0038,
+      "spread_w": 0.0038,
+      "t_naive": 1.22,
+      "t_clustered": 0.74,
       "clusters": 9,
       "cluster_by": "week",
       "verdict": "NOT PROVEN"
      },
      "21": {
-      "n_flow": 1211,
-      "n_fact": 450,
-      "flow_mean": -0.0134,
-      "fact_mean": -0.0163,
-      "flow_mean_w": -0.0131,
-      "fact_mean_w": -0.0161,
-      "flow_median": -0.0197,
-      "fact_median": -0.015,
-      "spread": 0.0029,
-      "spread_w": 0.003,
-      "t_naive": 0.42,
-      "t_clustered": 13.84,
+      "n_flow": 1352,
+      "n_fact": 507,
+      "flow_mean": -0.0037,
+      "fact_mean": -0.0105,
+      "flow_mean_w": -0.0033,
+      "fact_mean_w": -0.0107,
+      "flow_median": -0.0075,
+      "fact_median": -0.0123,
+      "spread": 0.0068,
+      "spread_w": 0.0074,
+      "t_naive": 1.03,
+      "t_clustered": 1.11,
       "clusters": 2,
       "cluster_by": "month",
-      "verdict": "WORKING"
+      "verdict": "NOT PROVEN"
      }
     }
    },
@@ -146,18 +146,18 @@
     "test": "gap_gt_0",
     "horizons": {
      "21": {
-      "n_flow": 423,
-      "n_fact": 163,
-      "flow_mean": 0.0401,
-      "fact_mean": 0.0341,
-      "flow_mean_w": 0.0408,
-      "fact_mean_w": 0.0341,
-      "flow_median": 0.0348,
-      "fact_median": 0.0267,
-      "spread": 0.006,
-      "spread_w": 0.0067,
-      "t_naive": 0.53,
-      "t_clustered": 1.37,
+      "n_flow": 499,
+      "n_fact": 191,
+      "flow_mean": 0.0521,
+      "fact_mean": 0.0448,
+      "flow_mean_w": 0.053,
+      "fact_mean_w": 0.0441,
+      "flow_median": 0.0478,
+      "fact_median": 0.035,
+      "spread": 0.0073,
+      "spread_w": 0.009,
+      "t_naive": 0.66,
+      "t_clustered": 38.19,
       "clusters": 2,
       "cluster_by": "month",
       "verdict": "not enough scored labels yet (need 200 of each)"
@@ -173,16 +173,16 @@
     "test": "gap_gt_0",
     "horizons": {
      "5": {
-      "n_flow": 660,
+      "n_flow": 662,
       "n_fact": 292,
       "flow_mean": 0.009,
       "fact_mean": -0.0003,
       "flow_mean_w": 0.0085,
       "fact_mean_w": -0.0008,
-      "flow_median": 0.0084,
+      "flow_median": 0.0085,
       "fact_median": -0.0031,
-      "spread": 0.0094,
-      "spread_w": 0.0094,
+      "spread": 0.0093,
+      "spread_w": 0.0093,
       "t_naive": 1.67,
       "t_clustered": 1.58,
       "clusters": 8,
@@ -190,21 +190,21 @@
       "verdict": "NOT PROVEN"
      },
      "21": {
-      "n_flow": 351,
-      "n_fact": 183,
-      "flow_mean": -0.033,
-      "fact_mean": -0.0195,
-      "flow_mean_w": -0.033,
-      "fact_mean_w": -0.0201,
-      "flow_median": -0.0265,
-      "fact_median": -0.0175,
-      "spread": -0.0135,
-      "spread_w": -0.013,
-      "t_naive": -1.14,
-      "t_clustered": -1.84,
+      "n_flow": 453,
+      "n_fact": 207,
+      "flow_mean": -0.0113,
+      "fact_mean": -0.011,
+      "flow_mean_w": -0.0112,
+      "fact_mean_w": -0.0112,
+      "flow_median": -0.0059,
+      "fact_median": -0.0136,
+      "spread": -0.0003,
+      "spread_w": 0.0001,
+      "t_naive": -0.03,
+      "t_clustered": 0.0,
       "clusters": 2,
       "cluster_by": "month",
-      "verdict": "not enough scored labels yet (need 200 of each)"
+      "verdict": "NOT PROVEN"
      }
     }
    },
@@ -217,18 +217,18 @@
     "test": "two_sided",
     "horizons": {
      "21": {
-      "n_flow": 775,
-      "n_fact": 285,
-      "flow_mean": -0.0428,
-      "fact_mean": -0.045,
-      "flow_mean_w": -0.0427,
-      "fact_mean_w": -0.0446,
-      "flow_median": -0.0418,
-      "fact_median": -0.038,
-      "spread": 0.0022,
-      "spread_w": 0.002,
-      "t_naive": 0.28,
-      "t_clustered": 0.22,
+      "n_flow": 840,
+      "n_fact": 314,
+      "flow_mean": -0.0368,
+      "fact_mean": -0.044,
+      "flow_mean_w": -0.0367,
+      "fact_mean_w": -0.0437,
+      "flow_median": -0.0344,
+      "fact_median": -0.0352,
+      "spread": 0.0072,
+      "spread_w": 0.007,
+      "t_naive": 0.96,
+      "t_clustered": 0.45,
       "clusters": 2,
       "cluster_by": "month",
       "verdict": "watching \u2014 no prediction registered"

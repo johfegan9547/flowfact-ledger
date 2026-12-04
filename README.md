@@ -15,12 +15,12 @@ scored labels of each and a t-statistic of at least 2, computed with moves group
 (21 days) so that one busy day cannot count as hundreds of independent results, and with the most extreme 1% of
 outcomes at each end capped.
 
-## Status (2026-12-03)
+## Status (2026-12-04)
 
-- days chained: **44** · head: `716e554e87a15f992fbbc4f47971cc8af8f0d53e75b0dfd4b33cd08a8a4e5add`
-- labels so far: **3188**
-- 5 trading days: NOT PROVEN — the gap is not significant once same-day moves are grouped (flow n=2200, fact n=758, gap 0.0039, clustered t 0.77)
-- 21 trading days: WORKING — fact-labelled moves kept going more than flow-labelled ones (flow n=1211, fact n=450, gap 0.003, clustered t 13.84)
+- days chained: **45** · head: `4a44e3b9593931297056ca9e043741c84ba10e4e3580dccd56980154573b2242`
+- labels so far: **3239**
+- 5 trading days: NOT PROVEN — the gap is not significant once same-day moves are grouped (flow n=2204, fact n=759, gap 0.0038, clustered t 0.74)
+- 21 trading days: NOT PROVEN — the gap is not significant once same-day moves are grouped (flow n=1352, fact n=507, gap 0.0074, clustered t 1.11)
 
 ## Pre-registered claims
 
@@ -28,12 +28,12 @@ Written down, fingerprinted and published before the live data that will judge t
 
 | id | claim | registered | counts from | horizon | live gap · t · verdict | backtest gap · t |
 |---|---|---|---|---|---|---|
-| P1 | Fact-labelled moves keep going more than flow-labelled moves (all big moves) | 2026-10-05 | 2026-10-02 | 5d | +0.39% · 0.77 · NOT PROVEN | +0.47% · 5.76 |
-| P1 | Fact-labelled moves keep going more than flow-labelled moves (all big moves) | 2026-10-05 | 2026-10-02 | 21d | +0.30% · 13.84 · WORKING | +0.61% · 3.41 |
-| S1 | No-news drops recover more than news drops over a month (down moves) | 2026-10-05 | 2026-10-05 | 21d | +0.67% · 1.37 · not enough scored labels yet (need 200 of each) | +0.82% · 2.67 |
-| S2 | The gap is clearest for 3–5σ moves | 2026-10-05 | 2026-10-05 | 5d | +0.94% · 1.58 · NOT PROVEN | +0.74% · 5.3 |
-| S2 | The gap is clearest for 3–5σ moves | 2026-10-05 | 2026-10-05 | 21d | -1.30% · -1.84 · not enough scored labels yet (need 200 of each) | +1.04% · 3.57 |
-| X1 | Up moves over a month — watching, no prediction | 2026-10-05 | 2026-10-05 | 21d | +0.20% · 0.22 · watching — no prediction registered | +0.38% · 1.52 |
+| P1 | Fact-labelled moves keep going more than flow-labelled moves (all big moves) | 2026-10-05 | 2026-10-02 | 5d | +0.38% · 0.74 · NOT PROVEN | +0.47% · 5.76 |
+| P1 | Fact-labelled moves keep going more than flow-labelled moves (all big moves) | 2026-10-05 | 2026-10-02 | 21d | +0.74% · 1.11 · NOT PROVEN | +0.61% · 3.41 |
+| S1 | No-news drops recover more than news drops over a month (down moves) | 2026-10-05 | 2026-10-05 | 21d | +0.90% · 38.19 · not enough scored labels yet (need 200 of each) | +0.82% · 2.67 |
+| S2 | The gap is clearest for 3–5σ moves | 2026-10-05 | 2026-10-05 | 5d | +0.93% · 1.58 · NOT PROVEN | +0.74% · 5.3 |
+| S2 | The gap is clearest for 3–5σ moves | 2026-10-05 | 2026-10-05 | 21d | +0.01% · 0.0 · NOT PROVEN | +1.04% · 3.57 |
+| X1 | Up moves over a month — watching, no prediction | 2026-10-05 | 2026-10-05 | 21d | +0.70% · 0.45 · watching — no prediction registered | +0.38% · 1.52 |
 
 ## Files
 
