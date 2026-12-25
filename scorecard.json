@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "version": "ff-1",
  "days_chained": 59,
  "head": "f9837f64df5b5d0f4de9dce964b72e505a99efa46a028951d8378067cb6b266e",
- "released_through": "2026-11-24",
+ "released_through": "2026-11-25",
  "live": {
   "labels": 3811,
   "method": "v2: clustered t (week \u22645d, month >5d), reversals winsorised 1%/99%",

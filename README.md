@@ -15,7 +15,7 @@ scored labels of each and a t-statistic of at least 2, computed with moves group
 (21 days) so that one busy day cannot count as hundreds of independent results, and with the most extreme 1% of
 outcomes at each end capped.
 
-## Status (2026-12-24)
+## Status (2026-12-25)
 
 - days chained: **59** · head: `f9837f64df5b5d0f4de9dce964b72e505a99efa46a028951d8378067cb6b266e`
 - labels so far: **3811**
